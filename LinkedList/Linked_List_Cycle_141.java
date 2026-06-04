@@ -44,8 +44,11 @@ public class Linked_List_Cycle_141 {
         n3.next = n4;
         n4.next = n5;
 
+        // List looks like: 1 -> 2 -> 3 -> 4 -> 5
         // Create cycle: 5 -> 2
         n5.next = n2;
+        // what List looks like after creating cycle: 1 -> 2 -> 3 -> 4 -> 5-> 2 ->3 -> 4
+        // -> 5
 
         Linked_List_Cycle_141 solution = new Linked_List_Cycle_141();
 
