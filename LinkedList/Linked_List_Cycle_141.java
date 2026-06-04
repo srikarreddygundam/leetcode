@@ -2,6 +2,15 @@ package LinkedList;
 
 public class Linked_List_Cycle_141 {
 
+    static class ListNode {
+        int val;
+        ListNode next;
+
+        ListNode(int val) {
+            this.val = val;
+        }
+    }
+
     public boolean hasCycle(ListNode head) {
 
         ListNode slow = head;
